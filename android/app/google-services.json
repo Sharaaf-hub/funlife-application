@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "969990285191",
+    "project_id": "funlife-application",
+    "storage_bucket": "funlife-application.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969990285191:android:02151471cf18f2e6739522",
+        "android_client_info": {
+          "package_name": "com.example.funlife_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4LjnlPJouDUBr5eDMSZRICRY7A1jWo5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
